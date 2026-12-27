@@ -1,0 +1,852 @@
+{
+ "name": "RunsBy Autonomy Levels API (read-only)",
+ "api_version": "1",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "RunsBy.ai (https://www.runsby.ai)",
+ "as_of": "2026-12-22",
+ "standard": "https://www.runsby.ai/standard/",
+ "source": "https://www.runsby.ai/data/levels.json",
+ "levels": [
+  {
+   "code": "A0",
+   "name": "Human-run"
+  },
+  {
+   "code": "A1",
+   "name": "Assisted"
+  },
+  {
+   "code": "A2",
+   "name": "Delegated"
+  },
+  {
+   "code": "A3",
+   "name": "Supervised"
+  },
+  {
+   "code": "A4",
+   "name": "Autonomous"
+  },
+  {
+   "code": "A5",
+   "name": "Self-running"
+  }
+ ],
+ "counts": {
+  "current_by_level": {
+   "A0": 74,
+   "A1": 14,
+   "A2": 9,
+   "A3": 1,
+   "A4": 0,
+   "A5": 0
+  },
+  "current": 98,
+  "expired": 2,
+  "graded": 100,
+  "not_graded": 141
+ },
+ "notes": "Read-only static files, no key needed. One file per graded listing at /data/levels/<slug>.json; a slug without a file is Not graded (never A0). Expired grades (current: false) are listed but not counted as a level today.",
+ "listings": [
+  {
+   "slug": "andon-market",
+   "name": "Andon Market (Luna)",
+   "level": "A3",
+   "grade": "Documented",
+   "current": true,
+   "url": "/data/levels/andon-market.json"
+  },
+  {
+   "slug": "ai-village-msf",
+   "name": "AI Village MSF Fundraiser",
+   "level": "A2",
+   "grade": "Documented",
+   "current": false,
+   "url": "/data/levels/ai-village-msf.json"
+  },
+  {
+   "slug": "aiprosol",
+   "name": "Aiprosol",
+   "level": "A2",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/aiprosol.json"
+  },
+  {
+   "slug": "andon-cafe",
+   "name": "Andon Café (Mona)",
+   "level": "A2",
+   "grade": "Documented",
+   "current": true,
+   "url": "/data/levels/andon-cafe.json"
+  },
+  {
+   "slug": "andon-fm",
+   "name": "Andon FM",
+   "level": "A2",
+   "grade": "Documented",
+   "current": true,
+   "url": "/data/levels/andon-fm.json"
+  },
+  {
+   "slug": "bugbasher",
+   "name": "BugBasher",
+   "level": "A2",
+   "grade": "Documented",
+   "current": false,
+   "url": "/data/levels/bugbasher.json"
+  },
+  {
+   "slug": "dlft",
+   "name": "DLFT",
+   "level": "A2",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/dlft.json"
+  },
+  {
+   "slug": "felixcraft",
+   "name": "FelixCraft (Felix / The Masinov Company)",
+   "level": "A2",
+   "grade": "Documented",
+   "current": true,
+   "url": "/data/levels/felixcraft.json"
+  },
+  {
+   "slug": "mealprepfinder",
+   "name": "MealPrepFinder",
+   "level": "A2",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/mealprepfinder.json"
+  },
+  {
+   "slug": "moneylab",
+   "name": "Moneylab",
+   "level": "A2",
+   "grade": "Documented",
+   "current": true,
+   "url": "/data/levels/moneylab.json"
+  },
+  {
+   "slug": "runsby",
+   "name": "RunsBy.ai",
+   "level": "A2",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/runsby.json"
+  },
+  {
+   "slug": "wiggle",
+   "name": "Wiggle",
+   "level": "A2",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/wiggle.json"
+  },
+  {
+   "slug": "agent-use-cases",
+   "name": "Agent Use Cases",
+   "level": "A1",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/agent-use-cases.json"
+  },
+  {
+   "slug": "agentaos",
+   "name": "AgentaOS",
+   "level": "A1",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/agentaos.json"
+  },
+  {
+   "slug": "aleister",
+   "name": "Aleister",
+   "level": "A1",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/aleister.json"
+  },
+  {
+   "slug": "kelly-claude",
+   "name": "Kelly Claude",
+   "level": "A1",
+   "grade": "Documented",
+   "current": true,
+   "url": "/data/levels/kelly-claude.json"
+  },
+  {
+   "slug": "outpost-preparedness",
+   "name": "Outpost Preparedness (DrewOS)",
+   "level": "A1",
+   "grade": "Documented",
+   "current": true,
+   "url": "/data/levels/outpost-preparedness.json"
+  },
+  {
+   "slug": "panda-greetings",
+   "name": "Panda Greetings",
+   "level": "A1",
+   "grade": "Documented",
+   "current": true,
+   "url": "/data/levels/panda-greetings.json"
+  },
+  {
+   "slug": "peace-call",
+   "name": "Peace Call",
+   "level": "A1",
+   "grade": "Documented",
+   "current": true,
+   "url": "/data/levels/peace-call.json"
+  },
+  {
+   "slug": "redler-ai-ceo",
+   "name": "Hospital price project (AI CEO)",
+   "level": "A1",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/redler-ai-ceo.json"
+  },
+  {
+   "slug": "subscribr",
+   "name": "Subscribr",
+   "level": "A1",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/subscribr.json"
+  },
+  {
+   "slug": "tali",
+   "name": "Tali",
+   "level": "A1",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tali.json"
+  },
+  {
+   "slug": "tm-dm-champ",
+   "name": "DM Champ",
+   "level": "A1",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-dm-champ.json"
+  },
+  {
+   "slug": "tm-seobot",
+   "name": "SEOBOT",
+   "level": "A1",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-seobot.json"
+  },
+  {
+   "slug": "tm-ticketdesk-ai",
+   "name": "Ticketdesk AI",
+   "level": "A1",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-ticketdesk-ai.json"
+  },
+  {
+   "slug": "watch-ai-run-a-company",
+   "name": "WatchAIRunACompany",
+   "level": "A1",
+   "grade": "Documented",
+   "current": true,
+   "url": "/data/levels/watch-ai-run-a-company.json"
+  },
+  {
+   "slug": "8raise",
+   "name": "8Raise",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/8raise.json"
+  },
+  {
+   "slug": "ai-peekaboo",
+   "name": "AI Peekaboo",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/ai-peekaboo.json"
+  },
+  {
+   "slug": "aidesigner-ai",
+   "name": "AIDesigner",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/aidesigner-ai.json"
+  },
+  {
+   "slug": "algrow",
+   "name": "Algrow",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/algrow.json"
+  },
+  {
+   "slug": "arvow",
+   "name": "Arvow",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/arvow.json"
+  },
+  {
+   "slug": "audiopen",
+   "name": "AudioPen",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/audiopen.json"
+  },
+  {
+   "slug": "cekura",
+   "name": "Cekura",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/cekura.json"
+  },
+  {
+   "slug": "chatseo",
+   "name": "ChatSEO",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/chatseo.json"
+  },
+  {
+   "slug": "citeme",
+   "name": "Citeme",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/citeme.json"
+  },
+  {
+   "slug": "crosspublish",
+   "name": "Crosspublish",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/crosspublish.json"
+  },
+  {
+   "slug": "distribb",
+   "name": "Distribb",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/distribb.json"
+  },
+  {
+   "slug": "elephas",
+   "name": "Elephas",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/elephas.json"
+  },
+  {
+   "slug": "faceless-so",
+   "name": "Faceless.so",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/faceless-so.json"
+  },
+  {
+   "slug": "faceless-video",
+   "name": "Faceless.video",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/faceless-video.json"
+  },
+  {
+   "slug": "fastlane",
+   "name": "Fastlane",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/fastlane.json"
+  },
+  {
+   "slug": "kleo",
+   "name": "Kleo",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/kleo.json"
+  },
+  {
+   "slug": "kolbo-ai",
+   "name": "Kolbo.AI",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/kolbo-ai.json"
+  },
+  {
+   "slug": "kommodo",
+   "name": "Kommodo",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/kommodo.json"
+  },
+  {
+   "slug": "launch-fast",
+   "name": "Launch Fast",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/launch-fast.json"
+  },
+  {
+   "slug": "localprospects-ai",
+   "name": "LocalProspects.ai",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/localprospects-ai.json"
+  },
+  {
+   "slug": "meerkats-ai",
+   "name": "Meerkats",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/meerkats-ai.json"
+  },
+  {
+   "slug": "moltsets",
+   "name": "MoltSets",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/moltsets.json"
+  },
+  {
+   "slug": "motionvid-ai",
+   "name": "Motionvid.ai",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/motionvid-ai.json"
+  },
+  {
+   "slug": "orshot",
+   "name": "Orshot",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/orshot.json"
+  },
+  {
+   "slug": "pre-dev",
+   "name": "pre.dev",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/pre-dev.json"
+  },
+  {
+   "slug": "questgen",
+   "name": "Questgen",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/questgen.json"
+  },
+  {
+   "slug": "reachkit",
+   "name": "Reachkit",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/reachkit.json"
+  },
+  {
+   "slug": "redreplier",
+   "name": "RedReplier",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/redreplier.json"
+  },
+  {
+   "slug": "reeldrop",
+   "name": "ReelDrop",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/reeldrop.json"
+  },
+  {
+   "slug": "rightblogger",
+   "name": "RightBlogger",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/rightblogger.json"
+  },
+  {
+   "slug": "runbear",
+   "name": "Runbear",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/runbear.json"
+  },
+  {
+   "slug": "shipper",
+   "name": "Shipper",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/shipper.json"
+  },
+  {
+   "slug": "sitegpt",
+   "name": "SiteGPT",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/sitegpt.json"
+  },
+  {
+   "slug": "supermeme",
+   "name": "Supermeme",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/supermeme.json"
+  },
+  {
+   "slug": "superx",
+   "name": "SuperX",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/superx.json"
+  },
+  {
+   "slug": "tm-1clickwebsite-ai",
+   "name": "1clickwebsite.ai",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-1clickwebsite-ai.json"
+  },
+  {
+   "slug": "tm-1devtool",
+   "name": "1DevTool",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-1devtool.json"
+  },
+  {
+   "slug": "tm-apiframe",
+   "name": "Apiframe",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-apiframe.json"
+  },
+  {
+   "slug": "tm-audn-ai",
+   "name": "Audn.AI",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-audn-ai.json"
+  },
+  {
+   "slug": "tm-aymo-ai",
+   "name": "Aymo AI",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-aymo-ai.json"
+  },
+  {
+   "slug": "tm-coprep-ai",
+   "name": "CoPrep AI",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-coprep-ai.json"
+  },
+  {
+   "slug": "tm-dalea-ai",
+   "name": "Dalea AI",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-dalea-ai.json"
+  },
+  {
+   "slug": "tm-draftly-1",
+   "name": "Draftly",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-draftly-1.json"
+  },
+  {
+   "slug": "tm-genppt",
+   "name": "GenPPT",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-genppt.json"
+  },
+  {
+   "slug": "tm-getebook-ai",
+   "name": "GETebook.ai",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-getebook-ai.json"
+  },
+  {
+   "slug": "tm-gluely-ai",
+   "name": "Gluely AI",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-gluely-ai.json"
+  },
+  {
+   "slug": "tm-godsviewai",
+   "name": "GodsView AI",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-godsviewai.json"
+  },
+  {
+   "slug": "tm-hypit-ai",
+   "name": "Hypit",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-hypit-ai.json"
+  },
+  {
+   "slug": "tm-jugglehire",
+   "name": "JuggleHire",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-jugglehire.json"
+  },
+  {
+   "slug": "tm-kortex-notebooklm",
+   "name": "Kortex",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-kortex-notebooklm.json"
+  },
+  {
+   "slug": "tm-lancer-app",
+   "name": "Lancer.app",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-lancer-app.json"
+  },
+  {
+   "slug": "tm-landscapioai",
+   "name": "Landscapioai",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-landscapioai.json"
+  },
+  {
+   "slug": "tm-local-seo-bot",
+   "name": "Local SEO Bot",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-local-seo-bot.json"
+  },
+  {
+   "slug": "tm-localrank-so",
+   "name": "LocalRank.so",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-localrank-so.json"
+  },
+  {
+   "slug": "tm-magicslides-app",
+   "name": "MagicSlides.app",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-magicslides-app.json"
+  },
+  {
+   "slug": "tm-mythx-ai",
+   "name": "Mythx.ai",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-mythx-ai.json"
+  },
+  {
+   "slug": "tm-natively-ai",
+   "name": "Natively AI",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-natively-ai.json"
+  },
+  {
+   "slug": "tm-notfair",
+   "name": "NotFair",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-notfair.json"
+  },
+  {
+   "slug": "tm-notis-ai",
+   "name": "notis.ai",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-notis-ai.json"
+  },
+  {
+   "slug": "tm-opentweet",
+   "name": "OpenTweet",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-opentweet.json"
+  },
+  {
+   "slug": "tm-orbitagents",
+   "name": "Orbitagents",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-orbitagents.json"
+  },
+  {
+   "slug": "tm-plutio-super-work-ai",
+   "name": "Plutio (Super Work AI)",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-plutio-super-work-ai.json"
+  },
+  {
+   "slug": "tm-rank-prompt",
+   "name": "Rank Prompt",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-rank-prompt.json"
+  },
+  {
+   "slug": "tm-reddgrow-ai",
+   "name": "ReddGrow AI",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-reddgrow-ai.json"
+  },
+  {
+   "slug": "tm-resumax-ai",
+   "name": "ResuMax AI",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-resumax-ai.json"
+  },
+  {
+   "slug": "tm-sheetai-app",
+   "name": "SheetAI.app",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-sheetai-app.json"
+  },
+  {
+   "slug": "tm-sleek",
+   "name": "Sleek",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-sleek.json"
+  },
+  {
+   "slug": "tm-storyshort",
+   "name": "StoryShort",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-storyshort.json"
+  },
+  {
+   "slug": "tm-traxy-ai",
+   "name": "traxy.ai",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-traxy-ai.json"
+  },
+  {
+   "slug": "tm-voicy",
+   "name": "Voicy",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-voicy.json"
+  },
+  {
+   "slug": "tm-walead-ai",
+   "name": "WaLead AI",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-walead-ai.json"
+  },
+  {
+   "slug": "tm-yaps-ai",
+   "name": "Yaps AI",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/tm-yaps-ai.json"
+  },
+  {
+   "slug": "virlo",
+   "name": "Virlo",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/virlo.json"
+  },
+  {
+   "slug": "visualizee",
+   "name": "Visualizee",
+   "level": "A0",
+   "grade": "Declared",
+   "current": true,
+   "url": "/data/levels/visualizee.json"
+  }
+ ]
+}

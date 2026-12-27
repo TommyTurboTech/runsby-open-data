@@ -1,0 +1,74 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.runsby/runsby",
+  "title": "RunsBy.ai Public Ledger & Autonomy Levels MCP",
+  "description": "Free, keyless, read-only MCP server for RunsBy.ai: query 241 tracked AI businesses, 98 current RunsBy Autonomy Levels (A0 to A5), verified vs founder-reported revenue, and live benchmarks under CC BY 4.0.",
+  "version": "2.0.0",
+  "websiteUrl": "https://www.runsby.ai/mcp/",
+  "repository": {
+    "url": "https://github.com/TommyTurboTech/runsby-open-data",
+    "source": "github"
+  },
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "updatedAt": "2026-12-22",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.runsby.ai/mcp"
+    }
+  ],
+  "stdio": {
+    "scriptUrl": "https://www.runsby.ai/mcp/runsby_levels_mcp.py",
+    "runtime": "python3",
+    "dependencies": "stdlib-only"
+  },
+  "capabilities": {
+    "readOnly": true,
+    "authentication": "none",
+    "tools": [
+      {
+        "name": "list_levels",
+        "title": "List graded businesses",
+        "description": "Businesses graded on the RunsBy Autonomy Levels (A0 Human-run to A5 Self-running), with level, evidence grade and whether the grade is current. Optional filters: level, current_only."
+      },
+      {
+        "name": "get_level",
+        "title": "Get one business's level",
+        "description": "One business's RunsBy level by its slug (as in https://www.runsby.ai/b/<slug>.html): level, grade, build mark, hands, rated and expiry dates, current, evidence links."
+      },
+      {
+        "name": "level_counts",
+        "title": "Counts per level today",
+        "description": "How many current grades sit at each level today, how many grades are expired, and how many listings are not graded yet."
+      },
+      {
+        "name": "search_ai_businesses",
+        "title": "Search AI businesses",
+        "description": "Search and filter all tracked AI businesses on RunsBy.ai by keyword query, category, autonomy level, MRR range (USD), AI model/provider, pricing model, OpenClaw ecosystem flag, solo founder flag, or verified status. Returns dated, status-flagged records."
+      },
+      {
+        "name": "get_business_revenue",
+        "title": "Get business revenue and verification details",
+        "description": "Look up one AI business by slug for its MRR/ARR/30-day/total revenue, verification tier and hold/source notes, pricing model, AI stack, autonomy level and canonical RunsBy.ai URL."
+      },
+      {
+        "name": "get_revenue_benchmarks",
+        "title": "Get AI business revenue benchmarks",
+        "description": "Live aggregate revenue and autonomy benchmarks from RunsBy.ai: summary totals, breakdowns by category, autonomy level (A0 to A5), pricing model, AI model provider, solo vs team, and OpenClaw."
+      },
+      {
+        "name": "compare_ai_businesses",
+        "title": "Compare 2 to 5 AI businesses side-by-side",
+        "description": "Compare 2 to 5 AI businesses side-by-side by slug: MRR/ARR/total revenue, verification status, autonomy level, pricing model, AI stack, category, solo/OpenClaw flags, and canonical URLs."
+      }
+    ]
+  },
+  "dataEndpoints": {
+    "directory": "https://www.runsby.ai/data/directory.json",
+    "benchmarks": "https://www.runsby.ai/data/benchmarks.json",
+    "levelsIndex": "https://www.runsby.ai/data/levels/index.json",
+    "levelsJson": "https://www.runsby.ai/data/levels.json",
+    "levelsCsv": "https://www.runsby.ai/data/levels.csv"
+  }
+}
