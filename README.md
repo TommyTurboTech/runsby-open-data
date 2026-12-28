@@ -30,6 +30,17 @@ Refreshed from the live public feeds on [runsby.ai](https://www.runsby.ai/mcp/);
 - **Kaggle Dataset:** [auralogicinc/runsby-ai-business-autonomy-ledger](https://www.kaggle.com/datasets/auralogicinc/runsby-ai-business-autonomy-ledger)
 - **License:** CC BY 4.0 for data (`data/*`); MIT for code (`mcp/*`). Attribution: `RunsBy.ai (https://www.runsby.ai)`.
 
+
+## Glama MCP Directory & Inspector
+
+[![RunsBy.ai MCP server](https://glama.ai/mcp/servers/TommyTurboTech/runsby-open-data/badge)](https://glama.ai/mcp/servers/TommyTurboTech/runsby-open-data)
+[![RunsBy.ai MCP connector](https://glama.ai/mcp/connectors/ai.runsby.www/runsby-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.runsby.www/runsby-mcp)
+
+Try the RunsBy.ai MCP server online before installing via our [Glama MCP Server listing](https://glama.ai/mcp/servers/TommyTurboTech/runsby-open-data) or [Glama Remote Connector listing](https://glama.ai/mcp/connectors/ai.runsby.www/runsby-mcp):
+
+- Browse all 7 read-only tools and check the server's quality score
+- Test live tool calls in your browser using [Glama MCP Inspector](https://glama.ai/mcp/inspector)
+- Verified on the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.runsby.www) (`ai.runsby.www/runsby-mcp`)
 ## Remote MCP Quickstart (Zero Auth)
 
 Connect any MCP-compatible client directly to `https://www.runsby.ai/mcp`. No API key, sign-up, or OAuth login is required. All 7 tools are read-only (`readOnlyHint: true`) with CORS enabled.
