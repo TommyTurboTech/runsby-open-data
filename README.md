@@ -18,6 +18,8 @@ size_categories:
 ---
 
 # RunsBy.ai Open Data & MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tommyturbotech-runsby-open-data-35588ce3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tommyturbotech-runsby-open-data-35588ce3)
+
 
 Open CC BY 4.0 dataset and free, read-only Model Context Protocol (MCP) server for tracked AI businesses, verified vs. founder-reported revenue, and RunsBy Autonomy Levels (A0 to A5) from [RunsBy.ai](https://www.runsby.ai/).
 
